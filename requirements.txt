@@ -1,3 +1,4 @@
-pandas
-pandera
-openpyxl
+
+pandas==3.1.2
+pandera==0.37.1
+openpyxl==3.1.5
