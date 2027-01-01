@@ -50,7 +50,17 @@
 
 ## Screenshots
 
-_Application screenshots will be added soon._
+### Home
+
+![Home](screenshots/home.png)
+
+### Data Overview
+
+![Data Overview](screenshots/overview.png)
+
+### Data Cleaning
+
+![Data Cleaning](screenshots/cleaning.png)
 
 ## Notes
 
