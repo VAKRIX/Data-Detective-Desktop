@@ -75,7 +75,3 @@ This project is proprietary software.
 All Rights Reserved. You may view the source code, but using, copying, modifying, or distributing it requires prior written permission from the copyright holder.
 
 See the [LICENSE](LICENSE) file for details.
-
----
-
-**Data Detective Desktop — Data Quality Made Easier.**
