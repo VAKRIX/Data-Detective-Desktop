@@ -9,6 +9,7 @@
 ![Inno Setup](https://img.shields.io/badge/Inno%20Setup-Installer-blue)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
+[![Tests](https://github.com/VAKRIX/Data-Detective-Desktop/actions/workflows/tests.yml/badge.svg)](https://github.com/VAKRIX/Data-Detective-Desktop/actions/workflows/tests.yml)
 
 **Data Detective Desktop** is a Windows desktop application designed to help users inspect, understand, and improve their datasets through an intuitive graphical interface.
 
@@ -49,7 +50,7 @@
 
 ## Screenshots
 
-*Application screenshots will be added soon.*
+_Application screenshots will be added soon._
 
 ## Notes
 
